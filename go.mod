@@ -4,5 +4,5 @@ go 1.12
 
 require (
 	github.com/goph/logur v0.11.0
-	github.com/sirupsen/logrus v1.2.0
+	github.com/sirupsen/logrus v1.8.3
 )
